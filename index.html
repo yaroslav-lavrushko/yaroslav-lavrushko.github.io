@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ярослав Лаврушко — коммерческий директор · результаты в цифрах</title>
-<meta name="description" content="Реализация Wildberries за 12 месяцев — 111 млн ₽. За апрель–июль 2026 года к тем же месяцам 2025 года реализация выросла на 86%, прибыль — на 138%.">
+<meta name="description" content="Реализация Wildberries за 12 месяцев — 111 млн ₽. Выручка Wildberries и Ozon за I квартал 2026 года — 30,1 млн ₽.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="Ярослав Лаврушко — коммерческий директор · результаты в цифрах">
-<meta property="og:description" content="Реализация Wildberries за 12 месяцев — 111 млн ₽. За апрель–июль 2026 года к тем же месяцам 2025 года реализация выросла на 86%, прибыль — на 138%.">
+<meta property="og:description" content="Реализация Wildberries за 12 месяцев — 111 млн ₽. Выручка Wildberries и Ozon за I квартал 2026 года — 30,1 млн ₽.">
 <meta property="og:image" content="https://yaroslav-lavrushko.github.io/og.png">
 <meta property="og:url" content="https://yaroslav-lavrushko.github.io/">
 <meta name="twitter:card" content="summary_large_image">
@@ -698,9 +698,9 @@ input[type=range].pl-r{width:100%; accent-color:var(--s2)}
       <div class="tile-sub">Wildberries, август 2025 – июль 2026. Маржинальность 23,5%</div>
     </div>
     <div class="tile">
-      <div class="tile-val up">+<span class="num" data-to="86" data-dec="0">0</span><span class="u">%</span></div>
-      <div class="tile-lab">Рост реализации Wildberries</div>
-      <div class="tile-sub">Апрель–июль 2026 к тем же месяцам 2025</div>
+      <div class="tile-val"><span class="num" data-to="30.1" data-dec="1">30,1</span><span class="u"> млн ₽</span></div>
+      <div class="tile-lab">Выручка Wildberries и Ozon</div>
+      <div class="tile-sub">I квартал 2026 года · в том числе Ozon — 5,65 млн ₽</div>
     </div>
     <div class="tile">
       <div class="tile-val up">+<span class="num" data-to="138" data-dec="0">0</span><span class="u">%</span></div>
@@ -723,16 +723,16 @@ input[type=range].pl-r{width:100%; accent-color:var(--s2)}
 
   <div class="card">
     <div class="chart-head">
-      <div class="chart-title" id="t-main">Реализация и прибыль, млн ₽</div>
+      <div class="chart-title" id="t-main">Реализация Wildberries, млн ₽</div>
       <div class="legend" id="l-main"></div>
     </div>
     <div class="chart-wrap" id="w-main"><svg id="c-main" role="img" aria-labelledby="t-main"></svg><div class="tip" id="p-main"></div></div>
     <div class="chart-foot">
-      <div class="chart-note"><i style="background:var(--s1)"></i><span>Июнь 2026 — 12,8 млн ₽, лучший месяц за все 18 месяцев ряда</span></div>
+      <div class="chart-note"><i style="background:var(--s1)"></i><span>Июнь 2026 — 12,8 млн ₽, максимум за показанный период</span></div>
       <button class="linkbtn" id="tbtn" aria-expanded="false" aria-controls="dtable">Показать таблицей</button>
     </div>
     <div class="tscroll"><table class="dt" id="dtable" hidden>
-      <thead><tr><th>Месяц</th><th>Реализация, млн ₽</th><th>Прибыль, млн ₽</th><th>Маржинальность</th><th>Реклама, ДРР</th><th>Продано, шт</th></tr></thead>
+      <thead><tr><th>Месяц</th><th>Реализация, млн ₽</th><th>Маржинальность</th><th>Реклама, ДРР</th><th>Продано, шт</th></tr></thead>
       <tbody id="dtbody"></tbody>
     </table></div>
   </div>
@@ -769,11 +769,11 @@ input[type=range].pl-r{width:100%; accent-color:var(--s2)}
         </div>
       </div>
       <div class="cmp-p">
-        <div class="cmp-lab">Прибыль</div>
+        <div class="cmp-lab">Прибыль к уровню 2025 года</div>
         <div class="cmp-delta">+138%</div>
         <div class="bars">
-          <div class="brow"><span>2025</span><div class="btrack"><div class="bfill" data-w="42.04" style="background:var(--ink-4)"></div></div><b>4,20 млн ₽</b></div>
-          <div class="brow"><span>2026</span><div class="btrack"><div class="bfill" data-w="100" style="background:var(--s2)"></div></div><b>9,99 млн ₽</b></div>
+          <div class="brow"><span>2025</span><div class="btrack"><div class="bfill" data-w="42.04" style="background:var(--ink-4)"></div></div><b>100%</b></div>
+          <div class="brow"><span>2026</span><div class="btrack"><div class="bfill" data-w="100" style="background:var(--s2)"></div></div><b>238%</b></div>
         </div>
       </div>
       <div class="cmp-p">
@@ -1357,25 +1357,25 @@ input[type=range].pl-r{width:100%; accent-color:var(--s2)}
 
 <script>
 "use strict";
-/* Помесячный ряд кабинета Wildberries. Реализация и прибыль — млн ₽. */
+/* Помесячный ряд кабинета Wildberries. Реализация — млн ₽. */
 var DATA=[
- {mo:"Мар",yr:"2025",rev:2.90,pr:0.55,mg:18.9,drr:4.1,un:1687},
- {mo:"Апр",yr:"2025",rev:4.58,pr:1.03,mg:22.4,drr:5.5,un:2454},
- {mo:"Май",yr:"2025",rev:4.57,pr:0.83,mg:18.1,drr:7.8,un:2502},
- {mo:"Июн",yr:"2025",rev:6.17,pr:1.23,mg:20.0,drr:4.1,un:3113},
- {mo:"Июл",yr:"2025",rev:6.62,pr:1.11,mg:16.9,drr:4.8,un:3422},
- {mo:"Авг",yr:"2025",rev:6.90,pr:1.24,mg:18.0,drr:3.9,un:3878},
- {mo:"Сен",yr:"2025",rev:7.31,pr:1.31,mg:18.0,drr:2.3,un:4456},
- {mo:"Окт",yr:"2025",rev:7.49,pr:1.49,mg:19.9,drr:2.9,un:4851},
- {mo:"Ноя",yr:"2025",rev:8.32,pr:1.47,mg:17.7,drr:2.9,un:5554},
- {mo:"Дек",yr:"2025",rev:11.14,pr:2.45,mg:22.0,drr:2.3,un:7538},
- {mo:"Янв",yr:"2026",rev:12.24,pr:3.16,mg:25.8,drr:2.7,un:7150},
- {mo:"Фев",yr:"2026",rev:10.69,pr:3.04,mg:28.4,drr:2.3,un:5760},
- {mo:"Мар",yr:"2026",rev:6.41,pr:1.96,mg:30.6,drr:1.6,un:2739},
- {mo:"Апр",yr:"2026",rev:7.51,pr:2.04,mg:27.2,drr:2.7,un:3152},
- {mo:"Май",yr:"2026",rev:9.58,pr:2.66,mg:27.7,drr:3.2,un:3872},
- {mo:"Июн",yr:"2026",rev:12.80,pr:3.02,mg:23.6,drr:3.4,un:5348},
- {mo:"Июл",yr:"2026",rev:10.90,pr:2.27,mg:20.8,drr:4.0,un:4294}
+ {mo:"Мар",yr:"2025",rev:2.90,mg:18.9,drr:4.1,un:1687},
+ {mo:"Апр",yr:"2025",rev:4.58,mg:22.4,drr:5.5,un:2454},
+ {mo:"Май",yr:"2025",rev:4.57,mg:18.1,drr:7.8,un:2502},
+ {mo:"Июн",yr:"2025",rev:6.17,mg:20.0,drr:4.1,un:3113},
+ {mo:"Июл",yr:"2025",rev:6.62,mg:16.9,drr:4.8,un:3422},
+ {mo:"Авг",yr:"2025",rev:6.90,mg:18.0,drr:3.9,un:3878},
+ {mo:"Сен",yr:"2025",rev:7.31,mg:18.0,drr:2.3,un:4456},
+ {mo:"Окт",yr:"2025",rev:7.49,mg:19.9,drr:2.9,un:4851},
+ {mo:"Ноя",yr:"2025",rev:8.32,mg:17.7,drr:2.9,un:5554},
+ {mo:"Дек",yr:"2025",rev:11.14,mg:22.0,drr:2.3,un:7538},
+ {mo:"Янв",yr:"2026",rev:12.24,mg:25.8,drr:2.7,un:7150},
+ {mo:"Фев",yr:"2026",rev:10.69,mg:28.4,drr:2.3,un:5760},
+ {mo:"Мар",yr:"2026",rev:6.41,mg:30.6,drr:1.6,un:2739},
+ {mo:"Апр",yr:"2026",rev:7.51,mg:27.2,drr:2.7,un:3152},
+ {mo:"Май",yr:"2026",rev:9.58,mg:27.7,drr:3.2,un:3872},
+ {mo:"Июн",yr:"2026",rev:12.80,mg:23.6,drr:3.4,un:5348},
+ {mo:"Июл",yr:"2026",rev:10.90,mg:20.8,drr:4.0,un:4294}
 ];
 var DIR_IDX=8; /* ноябрь 2025 — назначение директором */
 var MONTH_FULL={"Мар":"Март","Апр":"Апрель","Май":"Май","Июн":"Июнь","Июл":"Июль","Авг":"Август","Сен":"Сентябрь","Окт":"Октябрь","Ноя":"Ноябрь","Дек":"Декабрь","Янв":"Январь","Фев":"Февраль"};
@@ -1436,12 +1436,6 @@ function Chart(cfg){
         var b=el("path",{d:path,fill:C.s1}); b.style.transition="opacity .16s";
         svg.appendChild(b); bars.push(b);
       });
-      var dp=DATA.map(function(d,i){return (i?"L":"M")+cx(i)+" "+y(d.pr);}).join(" ");
-      svg.appendChild(el("path",{d:dp,fill:"none",stroke:C.s2,"stroke-width":2,"stroke-linejoin":"round","stroke-linecap":"round"}));
-      DATA.forEach(function(d,i){
-        var c=el("circle",{cx:cx(i),cy:y(d.pr),r:4,fill:C.s2,stroke:C.surf,"stroke-width":2});
-        c.style.transition="r .16s"; svg.appendChild(c); dots.push(c);
-      });
       if(!tiny){
         var pl=el("text",{x:cx(15),y:y(DATA[15].rev)-11,"text-anchor":"middle","font-size":11.5,"font-weight":600,fill:C.ink,"font-family":"inherit"});
         pl.textContent="12,8"; svg.appendChild(pl);
@@ -1482,10 +1476,10 @@ function Chart(cfg){
       function row(c,l,v){return '<div class="tip-r"><i style="background:'+c+'"></i>'+l+' <b>'+v+'</b></div>';}
       var rows;
       if(cfg.kind==="bars"){
-        rows=row(C.s1,"Реализация",fmt(d.rev,2)+" млн ₽")+row(C.s2,"Прибыль",fmt(d.pr,2)+" млн ₽")
+        rows=row(C.s1,"Реализация",fmt(d.rev,2)+" млн ₽")
             +row("transparent","Маржинальность",fmt(d.mg,1)+"%")+row("transparent","Продано",d.un.toLocaleString("ru-RU")+" шт");
       }else if(cfg.key==="mg"){
-        rows=row(acc,"Маржинальность",fmt(d.mg,1)+"%")+row("transparent","Прибыль",fmt(d.pr,2)+" млн ₽");
+        rows=row(acc,"Маржинальность",fmt(d.mg,1)+"%");
       }else{
         rows=row(acc,"ДРР",fmt(d.drr,1)+"%")+row("transparent","Продано",d.un.toLocaleString("ru-RU")+" шт");
       }
@@ -1510,8 +1504,7 @@ function Chart(cfg){
 
     if(cfg.legend){
       document.getElementById(cfg.legend).innerHTML=
-        '<span class="lg bar"><i style="background:'+C.s1+'"></i>Реализация</span>'+
-        '<span class="lg line"><i style="background:'+C.s2+'"></i>Прибыль</span>';
+        '<span class="lg bar"><i style="background:'+C.s1+'"></i>Реализация</span>';
     }
   }
   return draw;
@@ -1527,7 +1520,7 @@ function drawAll(){charts.forEach(function(f){f();});}
 /* таблица */
 (function(){
   document.getElementById("dtbody").innerHTML=DATA.map(function(d){
-    return "<tr><td>"+MONTH_FULL[d.mo]+" "+d.yr+"</td><td>"+fmt(d.rev,2)+"</td><td>"+fmt(d.pr,2)+"</td><td>"+fmt(d.mg,1)+"%</td><td>"+fmt(d.drr,1)+"%</td><td>"+d.un.toLocaleString("ru-RU")+"</td></tr>";
+    return "<tr><td>"+MONTH_FULL[d.mo]+" "+d.yr+"</td><td>"+fmt(d.rev,2)+"</td><td>"+fmt(d.mg,1)+"%</td><td>"+fmt(d.drr,1)+"%</td><td>"+d.un.toLocaleString("ru-RU")+"</td></tr>";
   }).join("");
   var btn=document.getElementById("tbtn"),tbl=document.getElementById("dtable");
   btn.addEventListener("click",function(){
