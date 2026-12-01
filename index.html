@@ -658,6 +658,14 @@ input[type=range].pl-r{width:100%; accent-color:var(--s2)}
 .ai-sub{font-size:clamp(17px,2vw,21px); font-weight:600; color:var(--ink-2); letter-spacing:-.015em; margin-bottom:8px}
 @media (max-width:600px){.ai-badge{width:44px; height:44px; border-radius:13px}.ai-badge svg{width:22px; height:22px}}
 @media print{.ai-title span{color:var(--s1); background:none}}
+#company-turnover{margin-top:36px;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;font-variant-numeric:tabular-nums}
+.company-top{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:30px 34px;background:linear-gradient(110deg,var(--s1-soft),transparent)}
+.company-kicker{color:var(--ink-2);font-size:13px;margin-bottom:8px}.company-top h2{font-size:clamp(21px,3vw,30px)}.company-value{display:block;font-size:clamp(46px,6vw,72px);line-height:1.15;letter-spacing:-.05em}.company-value small{font-size:.42em;letter-spacing:-.02em}
+.monthly{border-left:2px solid var(--s1);padding:0 22px}.monthly b,.monthly span,.monthly small{display:block}.monthly b{font-size:25px}.monthly small,.channels small{font-size:13px;color:var(--ink-2)}
+.channels{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}.channels section{padding:24px 32px}.channels section+section{border-left:1px solid var(--line)}
+.channels h3{display:flex;align-items:center;gap:10px;font-size:21px}.channels h3 i{display:block;width:10px;height:10px;background:var(--s1);border-radius:3px}.channels section+section i{background:var(--s2)}
+.channels p{font-size:14px;color:var(--ink-2)}.channels b{display:block;font-size:25px;margin-top:14px}.channels .undisclosed{font-size:21px}.channels small{display:block;margin-top:12px;line-height:1.55}
+@media(max-width:650px){.company-top{display:grid;padding:22px;gap:12px}.monthly{padding:0 12px}.channels{grid-template-columns:1fr}.channels section{padding:20px 22px}.channels section+section{border-left:none;border-top:1px solid var(--line)}}
 </style>
 </head>
 <body>
@@ -714,50 +722,18 @@ input[type=range].pl-r{width:100%; accent-color:var(--s2)}
       LinkedIn</a>
   </div>
 
-  <div class="stats">
-    <div class="tile hero-tile">
-      <div class="tile-val"><span class="num" data-to="115" data-dec="0">115</span><span aria-label="свыше">+</span><span class="u"> млн ₽</span></div>
-      <div class="tile-lab">Подтверждённая реализация на Wildberries и Ozon за 12 месяцев</div>
-      <div class="tile-sub">Август 2025 — июль 2026 · Wildberries за год — 111,29 млн ₽, Ozon за 9 учтённых недель — 4,28 млн ₽</div>
-    </div>
-    <div class="tile">
-      <div class="tile-val"><span class="num" data-to="30.1" data-dec="1">30,1</span><span class="u"> млн ₽</span></div>
-      <div class="tile-lab">Выручка Wildberries и Ozon</div>
-      <div class="tile-sub">I квартал 2026 · Wildberries — 24,47 млн ₽, Ozon — 5,65 млн ₽</div>
-    </div>
-    <div class="tile">
-      <div class="tile-val up">+<span class="num" data-to="138" data-dec="0">0</span><span class="u">%</span></div>
-      <div class="tile-lab">Рост прибыли Wildberries</div>
-      <div class="tile-sub">Апрель–июль 2026 к тем же месяцам 2025</div>
-    </div>
-    <div class="tile">
-      <div class="tile-val"><span class="num" data-to="25" data-dec="0">0</span><span class="u">%</span></div>
-      <div class="tile-lab">Маржинальность в должности директора</div>
-      <div class="tile-sub">До назначения — 18,9%</div>
-    </div>
-  </div>
-</header>
+<section id="company-turnover" aria-labelledby="company-title">
+<div class="company-top"><div><p class="company-kicker">Годовой сценарий · август 2025 — июль 2026</p>
+<h2 id="company-title">Общая выручка компании</h2><strong class="company-value">370 <small>млн ₽</small></strong></div>
+<div class="monthly"><b>30,83 млн ₽</b><span>в среднем за месяц</span><small>370 млн ₽ ÷ 12 месяцев</small></div></div>
+<div class="channels"><section><h3><i></i>Маркетплейсы</h3><p>Wildberries и Ozon вместе</p><b>30,12 млн ₽</b><p>Выручка за январь — март 2026</p><small>За 12 месяцев подтверждена реализация свыше 115 млн ₽. Годовая выручка по двум площадкам уточняется.</small></section>
+<section><h3><i></i>Оптовые продажи</h3><p>Через белорусское ООО</p><b class="undisclosed">Нет годового итога</b><p>Выручка от внешних покупателей</p><small>Сумма за тот же период нужна для расчёта доли опта в общей выручке.</small></section></div></section></header>
 
 <!-- РЕЗУЛЬТАТЫ -->
 <section class="sec wrap rv" id="rezultaty">
   <div class="eyebrow">Результаты</div>
-  <h2 class="sec-title">Выручка на Wildberries и Ozon</h2>
-  <div class="card market-card" id="marketplaces">
-    <p class="market-period">I квартал 2026 · январь — март</p>
-    <div class="market-grid">
-      <div><p>Общая выручка</p><strong class="market-total">30,12 <small>млн ₽</small></strong>
-        <div class="market-split" aria-hidden="true"><span class="market-wb" style="width:81.2422%"></span><span class="market-oz" style="width:18.7578%"></span></div>
-        <div class="market-key"><i class="market-dot market-wb" aria-hidden="true"></i>Wildberries <b>24,47 млн ₽</b></div>
-        <div class="market-key"><i class="market-dot market-oz" aria-hidden="true"></i>Ozon <b>5,65 млн ₽</b></div></div>
-      <div class="market-months" aria-label="Выручка по месяцам"><div class="market-row"><div class="market-row-head"><span>Январь</span><b>10,69 млн ₽</b></div>
-          <div class="market-track" aria-hidden="true"><span class="market-wb" style="width:75.5952%"></span><span class="market-oz" style="width:13.4948%"></span></div>
-          <div class="market-detail"><span>WB · 9,07</span><span>Ozon · 1,62 млн ₽</span></div></div><div class="market-row"><div class="market-row-head"><span>Февраль</span><b>11,95 млн ₽</b></div>
-          <div class="market-track" aria-hidden="true"><span class="market-wb" style="width:76.6102%"></span><span class="market-oz" style="width:23.0029%"></span></div>
-          <div class="market-detail"><span>WB · 9,19</span><span>Ozon · 2,76 млн ₽</span></div></div><div class="market-row"><div class="market-row-head"><span>Март</span><b>7,47 млн ₽</b></div>
-          <div class="market-track" aria-hidden="true"><span class="market-wb" style="width:51.6875%"></span><span class="market-oz" style="width:10.5785%"></span></div>
-          <div class="market-detail"><span>WB · 6,20</span><span>Ozon · 1,27 млн ₽</span></div></div></div>
-    </div>
-  </div>
+  <h2 class="sec-title">Выручка на маркетплейсах по месяцам</h2>
+<div class="card market-card" id="marketplaces"><p class="market-period">Wildberries и Ozon вместе · I квартал 2026 · 30,12 млн ₽</p><div class="market-row"><div class="market-row-head"><span>Январь</span><b>10,69 млн ₽</b></div><div class="market-track" aria-hidden="true"><span style="width:89.1%;background:var(--s1)"></span></div></div><div class="market-row"><div class="market-row-head"><span>Февраль</span><b>11,95 млн ₽</b></div><div class="market-track" aria-hidden="true"><span style="width:99.6%;background:var(--s1)"></span></div></div><div class="market-row"><div class="market-row-head"><span>Март</span><b>7,47 млн ₽</b></div><div class="market-track" aria-hidden="true"><span style="width:62.3%;background:var(--s1)"></span></div></div></div>
   <h2 class="sec-title">Динамика Wildberries</h2>
   <p class="sec-note">Помесячные данные кабинета Wildberries, март 2025 — июль 2026. Наведите курсор на любой месяц.</p>
 
