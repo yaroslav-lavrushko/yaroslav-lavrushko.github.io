@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ярослав Лаврушко — коммерческий директор · результаты в цифрах</title>
-<meta name="description" content="Реализация Wildberries за 12 месяцев — 111 млн ₽. Выручка Wildberries и Ozon за I квартал 2026 года — 30,1 млн ₽.">
+<meta name="description" content="Реализация на Wildberries и Ozon за 12 месяцев — свыше 115 млн ₽. Выручка Wildberries и Ozon за I квартал 2026 года — 30,1 млн ₽.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="Ярослав Лаврушко — коммерческий директор · результаты в цифрах">
-<meta property="og:description" content="Реализация Wildberries за 12 месяцев — 111 млн ₽. Выручка Wildberries и Ozon за I квартал 2026 года — 30,1 млн ₽.">
+<meta property="og:description" content="Реализация на Wildberries и Ozon за 12 месяцев — свыше 115 млн ₽. Выручка Wildberries и Ozon за I квартал 2026 года — 30,1 млн ₽.">
 <meta property="og:image" content="https://yaroslav-lavrushko.github.io/og.png">
 <meta property="og:url" content="https://yaroslav-lavrushko.github.io/">
 <meta name="twitter:card" content="summary_large_image">
@@ -232,6 +232,29 @@ html.js .rv.in{opacity:1; transform:none; transition:opacity .6s ease, transform
   .tile-val{font-size:30px}
   .season,.cta{padding:22px 18px}
 }
+
+
+/* Состав выручки по площадкам */
+.market-card{--wb:#ce71e7;--oz:#599dff;padding:clamp(18px,3vw,32px);margin-bottom:32px;break-inside:avoid}
+html[data-theme="light"] .market-card{--wb:#9741b6;--oz:#2673db}
+.market-period{color:var(--ink-2);font-size:13px;margin:4px 0 18px}
+.market-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr);align-items:center;gap:clamp(20px,5vw,64px)}
+.market-total{font-variant-numeric:tabular-nums;font-size:clamp(36px,5vw,56px);letter-spacing:-.055em;line-height:1.12}
+.market-total small{font-size:.43em;letter-spacing:0;font-weight:500}
+.market-split{display:flex;gap:3px;height:12px;border-radius:4px;overflow:hidden;margin:16px 0 12px}
+.market-wb{background:var(--wb)}.market-oz{background:var(--oz)}
+.market-key{display:flex;align-items:center;gap:8px;font-size:14px;padding:3px 0}
+.market-key b{margin-inline-start:auto;font-variant-numeric:tabular-nums}
+.market-dot{width:9px;height:9px;border-radius:2px;flex:none}
+.market-months{border-inline-start:1px solid var(--line);padding-inline-start:clamp(20px,4vw,42px)}
+.market-row+.market-row{margin-top:15px}
+.market-row-head,.market-detail{display:flex;justify-content:space-between;gap:8px;font-size:14px}
+.market-detail{justify-content:flex-start;flex-wrap:wrap;gap:3px 16px;color:var(--ink-2);font-size:12px}
+.market-track{display:flex;height:11px;border-radius:3px;overflow:hidden;background:var(--surface-3);margin:5px 0 4px}
+.market-track .market-oz{border-inline-start:2px solid var(--surface)}
+.market-context{margin:0 0 18px;color:var(--ink-2);font-size:14px}
+@media(max-width:650px){.market-grid{grid-template-columns:1fr}.market-months{padding:18px 0 0;border:0;border-top:1px solid var(--line)}}
+@media print{.market-card{padding:12px;margin:8px 0;print-color-adjust:exact;-webkit-print-color-adjust:exact}.market-grid{grid-template-columns:.8fr 1.3fr;gap:24px}.market-total{font-size:28px}.market-months{border:0;padding:0}.market-row+.market-row{margin-top:6px}}
 
 /* ============ ДОСТУПНОСТЬ И ПЕЧАТЬ ============ */
 @media (prefers-reduced-motion:reduce){
@@ -693,14 +716,14 @@ input[type=range].pl-r{width:100%; accent-color:var(--s2)}
 
   <div class="stats">
     <div class="tile hero-tile">
-      <div class="tile-val"><span class="num" data-to="111" data-dec="0">0</span><span class="u"> млн ₽</span></div>
-      <div class="tile-lab">Реализация Wildberries за 12 месяцев</div>
-      <div class="tile-sub">Wildberries, август 2025 – июль 2026. Маржинальность 23,5%</div>
+      <div class="tile-val"><span class="num" data-to="115" data-dec="0">115</span><span aria-label="свыше">+</span><span class="u"> млн ₽</span></div>
+      <div class="tile-lab">Подтверждённая реализация на Wildberries и Ozon за 12 месяцев</div>
+      <div class="tile-sub">Август 2025 — июль 2026 · Wildberries за год — 111,29 млн ₽, Ozon за 9 учтённых недель — 4,28 млн ₽</div>
     </div>
     <div class="tile">
       <div class="tile-val"><span class="num" data-to="30.1" data-dec="1">30,1</span><span class="u"> млн ₽</span></div>
       <div class="tile-lab">Выручка Wildberries и Ozon</div>
-      <div class="tile-sub">I квартал 2026 года · в том числе Ozon — 5,65 млн ₽</div>
+      <div class="tile-sub">I квартал 2026 · Wildberries — 24,47 млн ₽, Ozon — 5,65 млн ₽</div>
     </div>
     <div class="tile">
       <div class="tile-val up">+<span class="num" data-to="138" data-dec="0">0</span><span class="u">%</span></div>
@@ -718,7 +741,24 @@ input[type=range].pl-r{width:100%; accent-color:var(--s2)}
 <!-- РЕЗУЛЬТАТЫ -->
 <section class="sec wrap rv" id="rezultaty">
   <div class="eyebrow">Результаты</div>
-  <h2 class="sec-title">Как рос основной канал</h2>
+  <h2 class="sec-title">Выручка на Wildberries и Ozon</h2>
+  <div class="card market-card" id="marketplaces">
+    <p class="market-period">I квартал 2026 · январь — март</p>
+    <div class="market-grid">
+      <div><p>Общая выручка</p><strong class="market-total">30,12 <small>млн ₽</small></strong>
+        <div class="market-split" aria-hidden="true"><span class="market-wb" style="width:81.2422%"></span><span class="market-oz" style="width:18.7578%"></span></div>
+        <div class="market-key"><i class="market-dot market-wb" aria-hidden="true"></i>Wildberries <b>24,47 млн ₽</b></div>
+        <div class="market-key"><i class="market-dot market-oz" aria-hidden="true"></i>Ozon <b>5,65 млн ₽</b></div></div>
+      <div class="market-months" aria-label="Выручка по месяцам"><div class="market-row"><div class="market-row-head"><span>Январь</span><b>10,69 млн ₽</b></div>
+          <div class="market-track" aria-hidden="true"><span class="market-wb" style="width:75.5952%"></span><span class="market-oz" style="width:13.4948%"></span></div>
+          <div class="market-detail"><span>WB · 9,07</span><span>Ozon · 1,62 млн ₽</span></div></div><div class="market-row"><div class="market-row-head"><span>Февраль</span><b>11,95 млн ₽</b></div>
+          <div class="market-track" aria-hidden="true"><span class="market-wb" style="width:76.6102%"></span><span class="market-oz" style="width:23.0029%"></span></div>
+          <div class="market-detail"><span>WB · 9,19</span><span>Ozon · 2,76 млн ₽</span></div></div><div class="market-row"><div class="market-row-head"><span>Март</span><b>7,47 млн ₽</b></div>
+          <div class="market-track" aria-hidden="true"><span class="market-wb" style="width:51.6875%"></span><span class="market-oz" style="width:10.5785%"></span></div>
+          <div class="market-detail"><span>WB · 6,20</span><span>Ozon · 1,27 млн ₽</span></div></div></div>
+    </div>
+  </div>
+  <h2 class="sec-title">Динамика Wildberries</h2>
   <p class="sec-note">Помесячные данные кабинета Wildberries, март 2025 — июль 2026. Наведите курсор на любой месяц.</p>
 
   <div class="card">
